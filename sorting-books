@@ -1,0 +1,40 @@
+let books = [
+  {
+    title: "Atomic Habits",
+    authorName: "James Clear",
+    releaseYear: 1949, 
+  },
+
+  {
+    title: "The Embedded Entrepreneur",
+    authorName: "Arvid Kahl",
+    releaseYear: 2010, 
+  },
+
+  {
+    title: "Rich Dad Poor Dad",
+    authorName: "Robert Kiyosaki and Sharon Lechter",
+    releaseYear: 2005, 
+  },
+
+  {
+    title: "Zero to Sold",
+    authorName: "Arvid Kahl",
+    releaseYear: 2003, 
+  }
+];
+
+function sortByYear(book1,book2){
+  let sub = book1.releaseYear - book2.releaseYear;
+  if(sub < 0) {
+    return -1;
+  } else if(sub > 0) {
+    return 1;
+  } else {
+    return 0;
+  }
+};
+
+let filteredBooks = books.filter((year) => year.releaseYear > 1950);
+
+console.log(filteredBooks.sort(sortByYear));
